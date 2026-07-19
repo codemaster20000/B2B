@@ -1,0 +1,13 @@
+name: Security Scan
+
+on:
+  pull_request:
+  schedule:
+    - cron: "0 8 * * 1"
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Add dependency and container scans here"

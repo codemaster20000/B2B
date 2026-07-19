@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe8;
+  --bg-elevated: rgba(255, 255, 255, 0.72);
+  --surface: #ffffff;
+  --surface-strong: #fff7ee;
+  --text: #17202a;
+  --muted: #5b6775;
+  --border: rgba(23, 32, 42, 0.12);
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-soft: rgba(15, 118, 110, 0.12);
+  --shadow: 0 24px 80px rgba(17, 24, 39, 0.12);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --container: 1120px;
+}

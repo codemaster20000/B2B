@@ -1,0 +1,58 @@
+openapi: 3.0.3
+info:
+  title: B2B API
+  version: 0.1.0
+paths:
+  /api/health:
+    get:
+      summary: Health check
+      responses:
+        "200":
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - ok
+                  - service
+                  - timestamp
+                properties:
+                  ok:
+                    type: boolean
+                  service:
+                    type: string
+                  timestamp:
+                    type: string
+  /api/organizations:
+    get:
+      summary: List organizations
+      responses:
+        "200":
+          description: Organizations with summary counts
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - organizations
+                properties:
+                  organizations:
+                    type: array
+                    items:
+                      type: object
+                      required:
+                        - name
+                        - slug
+                        - memberCount
+                        - adminCount
+                      properties:
+                        name:
+                          type: string
+                        slug:
+                          type: string
+                        memberCount:
+                          type: integer
+                        adminCount:
+                          type: integer
+
