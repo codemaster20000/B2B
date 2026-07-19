@@ -1,6 +1,7 @@
 import { PageShell } from "../ui/PageShell";
 import { Pill } from "../ui/Pill";
 import { Card } from "../ui/Card";
+import { ActionLink } from "../ui/ActionLink";
 
 type OrganizationSummary = {
   name: string;
@@ -35,6 +36,9 @@ export function OrganizationsOverview({ organizations }: OrganizationsOverviewPr
               <p>Slug: {organization.slug}</p>
               <p>Members: {organization.memberCount}</p>
               <p>Admins: {organization.adminCount}</p>
+              <div className="card-action">
+                <ActionLink href={`/organizations/${organization.slug}`}>View organization</ActionLink>
+              </div>
             </Card>
           ))}
         </div>

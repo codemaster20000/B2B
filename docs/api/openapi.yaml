@@ -55,4 +55,23 @@ paths:
                           type: integer
                         adminCount:
                           type: integer
+  /api/organizations/{slug}:
+    get:
+      summary: Get an organization and its members
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Organization details
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [organization]
+        "404":
+          description: Organization was not found
 

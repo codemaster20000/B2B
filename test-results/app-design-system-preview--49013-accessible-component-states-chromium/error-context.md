@@ -1,0 +1,76 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e7]: B2B
+        - navigation "Primary navigation" [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "Organizations" [ref=e10] [cursor=pointer]:
+            - /url: /organizations
+          - link "Design system" [ref=e11] [cursor=pointer]:
+            - /url: /design-system
+        - generic [ref=e12]: Design system
+      - generic [ref=e14]:
+        - generic [ref=e15]: Foundations and primitives
+        - heading "Build consistent product screens from a small set of accessible parts." [level=1] [ref=e16]
+        - paragraph [ref=e17]: These examples are live components, not static mockups. Use them as the starting point for the organization and member-management flows.
+      - region "Actions and feedback" [ref=e18]:
+        - heading "Actions and feedback" [level=2] [ref=e19]
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - button "Save changes" [ref=e22]
+            - button "Cancel" [ref=e23]
+            - button "Remove member" [ref=e24]
+            - button "Saving changes" [disabled] [ref=e25]
+          - status [ref=e26]: Your organization details were saved.
+          - status [ref=e27]: This member has not accepted their invitation yet.
+          - alert [ref=e28]: We could not remove this member. Try again.
+      - region "Form controls" [ref=e29]:
+        - heading "Form controls" [level=2] [ref=e30]
+        - article [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33]:
+              - generic [ref=e34]: Member email
+              - textbox "Member email" [ref=e35]
+              - paragraph [ref=e36]: We’ll send an invitation to this address.
+            - generic [ref=e37]:
+              - generic [ref=e38]: Member email
+              - textbox "Member email" [ref=e39]: not-an-email
+              - alert [ref=e40]: Enter a valid work email address.
+            - generic [ref=e41]:
+              - generic [ref=e42]: Role
+              - combobox "Role" [ref=e43]:
+                - option "Administrator"
+                - option "Member" [selected]
+              - paragraph [ref=e44]: Roles control what a member can do in this organization.
+            - generic [ref=e45]:
+              - generic [ref=e46]: Personal message
+              - textbox "Personal message" [ref=e47]
+              - paragraph [ref=e48]: Optional; include context for the invitation.
+            - generic [ref=e49] [cursor=pointer]:
+              - checkbox "Send me a copy of this invitation" [ref=e50]
+              - generic [ref=e51] [cursor=pointer]: Send me a copy of this invitation
+            - button "Send invitation" [ref=e52]
+      - region "Empty states" [ref=e53]:
+        - heading "Empty states" [level=2] [ref=e54]
+        - generic [ref=e55]:
+          - heading "No members yet" [level=2] [ref=e56]
+          - paragraph [ref=e57]: Invite a teammate to give them access to this organization.
+          - button "Invite a member" [ref=e59]
+      - region "Tabs" [ref=e60]:
+        - heading "Tabs" [level=2] [ref=e61]
+        - generic [ref=e62]:
+          - tablist "Organization workspace sections" [ref=e63]:
+            - tab "Overview" [selected] [ref=e64] [cursor=pointer]
+            - tab "Members" [ref=e65] [cursor=pointer]
+            - tab "Settings" [ref=e66] [cursor=pointer]
+          - tabpanel "Overview" [ref=e67]:
+            - paragraph [ref=e68]: View the organization’s key details and activity.
+  - button "Open Next.js Dev Tools" [ref=e74] [cursor=pointer]:
+    - img [ref=e75] [cursor=pointer]
+  - alert [ref=e78]
+```

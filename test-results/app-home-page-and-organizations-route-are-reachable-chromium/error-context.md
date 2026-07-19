@@ -1,0 +1,51 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e7]: B2B
+        - navigation "Primary navigation" [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "Organizations" [ref=e10] [cursor=pointer]:
+            - /url: /organizations
+          - link "Design system" [ref=e11] [cursor=pointer]:
+            - /url: /design-system
+        - generic [ref=e12]: Organization
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - generic [ref=e15]: Organization workspace
+          - heading "Acme B2B" [level=1] [ref=e16]
+          - paragraph [ref=e17]: Manage the people and roles that have access to the acme-b2b organization.
+          - link "Back to organizations" [ref=e19] [cursor=pointer]:
+            - /url: /organizations
+        - complementary "Organization summary" [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - strong [ref=e23]: "1"
+              - generic [ref=e24]: members
+            - generic [ref=e25]:
+              - strong [ref=e26]: "1"
+              - generic [ref=e27]: administrators
+      - region "Members" [ref=e28]:
+        - heading "Members" [level=2] [ref=e29]
+        - table "Members of Acme B2B" [ref=e31]:
+          - caption [ref=e32]: Members of Acme B2B
+          - rowgroup [ref=e33]:
+            - row "Member Email Role" [ref=e34]:
+              - columnheader "Member" [ref=e35]
+              - columnheader "Email" [ref=e36]
+              - columnheader "Role" [ref=e37]
+          - rowgroup [ref=e38]:
+            - row "Admin User admin@acme.test admin" [ref=e39]:
+              - cell "Admin User" [ref=e40]:
+                - strong [ref=e41]: Admin User
+              - cell "admin@acme.test" [ref=e42]
+              - cell "admin" [ref=e43]:
+                - generic [ref=e44]: admin
+  - button "Open Next.js Dev Tools" [ref=e50] [cursor=pointer]:
+    - img [ref=e51] [cursor=pointer]
+  - alert [ref=e54]
+```

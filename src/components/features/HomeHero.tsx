@@ -36,6 +36,7 @@ export function HomeHero() {
               Open PRD
             </ActionLink>
             <ActionLink href="/docs/architecture/ARCHITECTURE.md">Review architecture</ActionLink>
+            <ActionLink href="/design-system">View design system</ActionLink>
             <ActionLink href="/organizations">Open organizations</ActionLink>
           </div>
         </div>

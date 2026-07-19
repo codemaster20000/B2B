@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { Brand } from "./Brand";
+import { Navigation } from "./Navigation";
 import { Pill } from "./Pill";
 
 type PageShellProps = {
@@ -13,6 +14,7 @@ export function PageShell({ badge, children }: PageShellProps) {
       <div className="page-shell">
         <header className="topbar">
           <Brand />
+          <Navigation />
           <Pill>{badge}</Pill>
         </header>
 
